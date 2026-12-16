@@ -1,0 +1,17 @@
+{
+  "name": "chores-dopamine-lineless-reel",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "description": "23-Scene Lineless Soft-Gradient Vector 2.5D Documentary Reel (EN + ES) for GitHub Actions",
+  "scripts": {
+    "dev": "node render.js --serve",
+    "preview:en": "node render.js --lang en --preview",
+    "preview:es": "node render.js --lang es --preview",
+    "render:en": "node render.js --lang en",
+    "render:es": "node render.js --lang es"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
